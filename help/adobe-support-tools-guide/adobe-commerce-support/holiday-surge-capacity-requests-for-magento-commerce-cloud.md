@@ -17,24 +17,22 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: a4ba265c36bd4ba6c7c563879834f2c59fdc58a4
+source-git-commit: b6ddc8c65b50c952766729a742a87d71ce621c84
 workflow-type: tm+mt
-source-wordcount: '586'
+source-wordcount: '581'
 ht-degree: 0%
 ---
 # Holiday Surge Capacity Requests für Adobe Commerce in unserer Cloud-Infrastruktur
 
 Während der Hauptsaison (etwa Mitte November bis Mitte Januar) empfiehlt Adobe allen auf unserer Cloud-Infrastruktur gehosteten Adobe Commerce-Händlern, sich auf den erhöhten Traffic vorzubereiten.
 
-Eine umfassende lösungsübergreifende Checkliste und Best Practices für die Vorbereitung Ihrer Systeme und Teams auf die Hauptsaison finden Sie im Handbuch [Adobe DX Unified Holiday Readiness](https://experienceleague.adobe.com/de/docs/support-resources/data-sheets/unified-holiday-readiness).
-
-**Planung und Schätzung des Traffic**
+## Planen und Schätzen des Traffics
 
 Wir empfehlen allen Adobe Commerce-Händlern in unserer Cloud-[&#x200B; (verwenden Sie diese Reihe von Empfehlungen zur Schätzung des Traffics in der Spitzensaison](https://business.adobe.com/blog/how-to/the-5-ps-of-peak-season-performance-a-guide-to-preparing-your-infrastructure-for-high-traffic) für die Spitzenumsatzsaison an Feiertagen jedes Jahr.
 
 Nachdem Sie die empfohlene Schätzung abgeschlossen haben und ein Datum gefunden haben, an dem Sie zusätzliche Kapazität benötigen, fahren Sie mit dem nächsten Schritt fort, um Informationen zum Anfordern von Spitzenkapazität zu erhalten.
 
-**Verlauf der Upsides anzeigen**
+## Verlauf der Upsides anzeigen
 
 Sie können den Verlauf der angeforderten Größenänderungen anzeigen, indem Sie die Informationen von Ihrem **CSM (Customer Success Manager) anfordern**.
 Für jede Größenänderungsanfrage stehen die folgenden Informationen zur Verfügung:
@@ -43,22 +41,23 @@ Für jede Größenänderungsanfrage stehen die folgenden Informationen zur Verf�
 * **Enddatum der Größe**: Datum, an dem der Cluster seine vorherige Größe zurückerhalten hat.
 * **vCPU-**: Die Größe des Clusters nach der Vergrößerung.
 * **Tage Nutzung**: für wie viele Tage der Cluster im Upsizer verblieben ist.
-* **Zeitraum vCPU**: Die vCPU-Größe wurde um die Anzahl der Tage geändert, die sie verwendet wurde. (Beispiel: vCPU-Größe 192 x 25 Tage entspricht 4.800).
+* **Zeitraum vCPU**: Die vCPU-Größe wurde um die Anzahl der Tage geändert, die sie verwendet wurde (z. B. entspricht die vCPU-Größe von 192 x 25 Tagen 4.800).
 
-**Überspannungskapazität anfordern**
+## Spitzenbelastungskapazität anfordern
 
-Adobe Commerce-Händler in unserer Cloud-Infrastruktur, die davon ausgehen, dass während der Urlaubszeit zusätzliche Kapazität benötigt wird, sollten [ein Ticket zur Unterstützung der Kapazitätssteigerung &#x200B;](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/how-to-request-temporary-magento-upsize.html?lang=de) unserem Hilfezentrum einreichen, in dem die Daten und der erwartete Kapazitätsbedarf innerhalb des Tickets angegeben sind. Bitte beachten Sie, dass eine höhere Kapazität die Nutzung Ihrer lizenzierten Überschusskapazität erfordert.
+Adobe Commerce-Händler in unserer Cloud-Infrastruktur, die davon ausgehen, dass während der Urlaubszeit zusätzliche Kapazität benötigt wird, sollten [ein Ticket zur Unterstützung der Kapazitätssteigerung &#x200B;](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/how-to-request-temporary-magento-upsize.html?lang=de) unserem Hilfe-Center einreichen, in dem die Daten und der erwartete Kapazitätsbedarf innerhalb des Tickets angegeben sind. Bitte beachten Sie, dass eine höhere Kapazität die Nutzung Ihrer lizenzierten Überschusskapazität erfordert.
 
-**Wir empfehlen, diese Tickets mindestens 48 Geschäftsstunden vor dem Zeitpunkt einzureichen, an dem die Kapazität benötigt wird. Darüber hinaus empfehlen wir, Anfragen für die Black Friday / Cyber Monday Periode so weit wie möglich im Voraus zu stellen, da die Kapazität in diesem Zeitraum begrenzt ist.**
+>[!NOTE]
+>
+>Wir empfehlen, diese Tickets mindestens 48 Geschäftsstunden vor dem Zeitpunkt einzureichen, an dem die Kapazität benötigt wird. Darüber hinaus empfehlen wir, Anfragen für die Black Friday / Cyber Monday Periode so weit wie möglich im Voraus zu stellen, da die Kapazität in diesem Zeitraum begrenzt ist.
 
+Benötigen Sie weitere Anleitungen zur Vorbereitung auf den Traffic in der Hochsaison? Adobe Commerce-Händler in unserer Cloud-Infrastruktur können sich an ihr Adobe-Account-Team wenden, um Hilfe, Strategie und Planungstipps für die Vorbereitung auf eine erfolgreiche Hochsaison zu erhalten. Wir empfehlen auch, den [Adobe for Business Blog](https://business.adobe.com/de/blog/) zu besuchen, um ganzjährig Strategietipps zu erhalten.
 
-**Weitere Hilfe?**
+## Verwandtes Lesen
 
-Benötigen Sie weitere Anleitungen zur Vorbereitung auf den Traffic in der Hochsaison? Adobe Commerce-Händler in unserer Cloud-Infrastruktur können sich an ihr Adobe-Account-Team wenden, um Hilfe, Strategie und Planungstipps für die Vorbereitung auf eine erfolgreiche Hochsaison zu erhalten. Wir empfehlen auch, den [Adobe for Business Blog](https://magento.com/blog) zu besuchen, um ganzjährig Strategietipps zu erhalten.
+Eine umfassende lösungsübergreifende Checkliste und Best Practices für die Vorbereitung Ihrer Systeme und Teams auf die Hauptsaison finden Sie im Handbuch [Adobe DX Unified Holiday Readiness](https://experienceleague.adobe.com/de/docs/support-resources/data-sheets/unified-holiday-readiness).
 
-## Ressourcen zur Überprüfung Ihrer Kapazität
-
-In unserer Support-Wissensdatenbank:
+Ressourcen zur Überprüfung Ihrer Kapazität:
 
 * [CPU-Zuordnungsberechnung für Adobe Commerce in Cloud Service](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-cpu-allocation-calculation.html?lang=de)
 * [Überprüfen, ob für Adobe Commerce on Cloud ein Upsize für die Instanzen des Hosts erforderlich ist](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-check-if-upsize-for-hosts-instances-is-needed.html?lang=de)
