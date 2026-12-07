@@ -28,7 +28,7 @@ Identitätstypen ermöglichen dem Unternehmen verschiedene Ebenen der Kontrolle 
 Die folgende Tabelle führt Sie bei der Auswahl des Identitätsmodells, das am besten zu Ihrer Organisation passt.
 
 >[!NOTE]
->Wenn Ihr Unternehmen nicht auf das Unternehmensspeichermodell von Adobe aktualisiert wurde und Sie weiterhin Adobe-IDs für Einzelpersonen verwenden, lesen Sie die Beschreibung in der [Identitätstypen](https://helpx.adobe.com/de/enterprise/using/identity.html#using-personal-adobe-id) unten.
+>Wenn Ihr Unternehmen nicht auf das Unternehmensspeichermodell von Adobe aktualisiert wurde und Sie weiterhin Adobe-IDs für Einzelpersonen verwenden, lesen Sie die Beschreibung in der [Identitätstyptabelle](https://helpx.adobe.com/de/enterprise/using/identity.html#using-personal-adobe-id) unten.
 
 <table>
 <thead>
@@ -88,16 +88,16 @@ Die folgende Tabelle führt Sie bei der Auswahl des Identitätsmodells, das am b
 </tr>
 <tr>
 <th scope="row"><strong>Creative Cloud für Unternehmen und Document Cloud für Unternehmen</strong></th>
-<td colspan="3">„Unterstützt“</td>
+<td colspan="3">Unterstützt</td>
 </tr>
 <tr>
 <th scope="row"><strong>Creative Cloud für Teams und Document Cloud für Teams</strong></th>
 <td colspan="2">Nicht unterstützt</td>
-<td>„Unterstützt“</td>
+<td>Unterstützt</td>
 </tr>
 <tr>
 <th scope="row"><strong>Experience Cloud</strong></th>
-<td colspan="3">„Unterstützt“</td>
+<td colspan="3">Unterstützt</td>
 </tr>
 <tr>
 <th scope="row"><strong>Empfohlen für</strong></th>
@@ -136,7 +136,7 @@ Die folgende Tabelle führt Sie bei der Auswahl des Identitätsmodells, das am b
 >[!NOTE]
 >
 >1. Die Passwortrichtlinie für Creative Cloud für Teams ist dieselbe wie für Creative Cloud für Einzelpersonen.
->1. Adobe ID-Benutzer authentifizieren sich mit ihren Adobe ID-Anmeldeinformationen oder durch das Authentifizierungsmodell ihres eigenen Unternehmens (SSO, 2FA usw.). In solchen Fällen werden Benutzer zur SSO-Seite der verantwortlichen Organisation weitergeleitet. Nach der Authentifizierung müssen Benutzende möglicherweise [ein Geschäftsprofil auswählen](https://helpx.adobe.com/de/enterprise/kb/enterprise-id-faq.html#choose-profile).
+>1. Adobe ID-Benutzer authentifizieren sich mit ihren Adobe ID-Anmeldeinformationen oder durch das Authentifizierungsmodell ihres eigenen Unternehmens (SSO, 2FA usw.). In solchen Fällen werden Benutzer zur SSO-Seite der verantwortlichen Organisation weitergeleitet. Nach der Authentifizierung müssen Benutzer möglicherweise [ein Geschäftsprofil auswählen](https://helpx.adobe.com/de/enterprise/kb/enterprise-id-faq.html#choose-profile).
 
 ## Verwenden von Personal Adobe IDs
 
@@ -170,15 +170,15 @@ Adobe aktualisiert alle Teams und Unternehmenskunden auf das Enterprise-Speicher
 </tr>
 <tr>
 <th scope="row"><strong>Passwort zurücksetzen</strong></th>
-<td><a href="https://helpx.adobe.com/de/manage-account/using/change-or-reset-password.html">Setzen Sie Ihr Kontokennwort zurück.</a>  Siehe Nummer 2 im folgenden Abschnitt.</td>
+<td><a href="https://helpx.adobe.com/de/manage-account/using/change-or-reset-password.html">Kontokennwort zurücksetzen.</a>  Siehe Nummer 2 im folgenden Abschnitt.</td>
 </tr>
 <tr>
 <th scope="row"><strong>Creative Cloud für Unternehmen und Document Cloud für Unternehmen</strong></th>
-<td>„Unterstützt“</td>
+<td>Unterstützt</td>
 </tr>
 <tr>
 <th scope="row"><strong>Experience Cloud</strong></th>
-<td>„Unterstützt“</td>
+<td>Unterstützt</td>
 </tr>
 <tr>
 <th scope="row"><strong>Nur für verfügbar/Empfohlen für</strong></th>
@@ -202,8 +202,8 @@ Adobe aktualisiert alle Teams und Unternehmenskunden auf das Enterprise-Speicher
 >[!NOTE]
 >
 >1. Die Passwortrichtlinie für Creative Cloud für Teams ist dieselbe wie für Creative Cloud für Einzelpersonen.
->1. Bei Creative Cloud für Unternehmenskunden, die [Unternehmensspeicher](https://helpx.adobe.com/de/enterprise/using/manage-adobe-storage.html) verwenden, können Administratoren Adobe ID-Benutzer zur Admin Console hinzufügen, sie jedoch nicht zu Produktprofilen hinzufügen. Administratoren müssen Adobe ID-Benutzer zu einem anderen Identitätstyp migrieren.
->1. Es gibt einige Produkte und Services, z. B. die **Adobe-Lizenzierungs-Website, die nur Adobe ID**.
+>1. Für Creative Cloud für Unternehmenskunden, die [Unternehmensspeicher](https://helpx.adobe.com/de/enterprise/using/manage-adobe-storage.html) verwenden, können Administratoren Adobe ID-Benutzer zur Admin Console hinzufügen, sie jedoch nicht zu Produktprofilen hinzufügen. Administratoren müssen Adobe ID-Benutzer zu einem anderen Identitätstyp migrieren.
+>1. Einige Produkte und Services, z. B. die **Adobe-Lizenzierungs-Website, unterstützen nur** Adobe ID.
 
 ## Ähnliche Themen
 
