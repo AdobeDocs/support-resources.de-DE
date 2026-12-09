@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a4ba265c36bd4ba6c7c563879834f2c59fdc58a4
+source-git-commit: 6e9e69239721640935373310a5a792cadf3817ea
 workflow-type: tm+mt
-source-wordcount: '2614'
+source-wordcount: '2701'
 ht-degree: 0%
 ---
 
@@ -37,19 +37,27 @@ ht-degree: 0%
 
 Diese Versionshinweise enthalten Aktualisierungen zur Experience League-Unterstützung und umfassen:
 
-![Neu](../adobe-support-tools-guide/assets/new.svg) Neue Funktionen
+![Neue](../adobe-support-tools-guide/assets/new.svg) neue Funktionen
 ![Fehlerbehebung](../adobe-support-tools-guide/assets/fix.svg) Fehlerbehebungen und Verbesserungen
-![Bug](../adobe-support-tools-guide/assets/bug.svg) Bekannte Probleme
+![Fehler](../adobe-support-tools-guide/assets/bug.svg) Bekannte Probleme
+
+## &#x200B;9. Dezember 2026 - Senden von Premium Learning-Fällen an den Experience League-Support
+
+1. Wenn Sie über ein Premium Learning-Abonnement verfügen, können Sie jetzt Fälle über Premium Learning im Experience League-Support einreichen.
+
+1. Berechtigungen für Premium Learning sind nicht an eine einzige Organisation gebunden. Sie können Premium Learning-Anfragen aus jedem von Ihnen ausgewählten Unternehmen verwalten, wenn die E-Mail-Adresse, mit der Sie sich anmelden, Zugriff auf Premium Learning hat.
+
+1. Zunächst können Fälle nur über das klassische Fallformular übermittelt werden. Der **KI-Chat** für Premium Learning wird in einer zukünftigen Version hinzugefügt.
 
 ## &#x200B;15. September 2026 - Updates zum Support nach Geschäftsschluss in Japan
 
-1. Kunden in Japan erhalten jetzt telefonischen Support über einen neuen **KI-Sprachassistenten** abends, nachts und am Wochenende, wenn keine Live-Agenten verfügbar sind. Natürliche Sprache auf Japanisch wird unterstützt - keine Keywords oder Menünavigation erforderlich.
+1. Kunden in Japan erhalten jetzt telefonischen Support über einen neuen **KI-Sprachassistenten** an Abenden, Nächten und Wochenenden, wenn keine Live-Agenten verfügbar sind. Natürliche Sprache auf Japanisch wird unterstützt - keine Keywords oder Menünavigation erforderlich.
 
-1. Der **KI-Sprachassistent** kann sofort den Fallstatus überprüfen und Ihnen mitteilen, ob Ihr Fall noch untersucht wird, auf weitere Informationen wartet oder gelöst wurde.
+1. Der **KI-Sprachassistent** kann den Fallstatus sofort überprüfen und Ihnen mitteilen, ob der Fall noch untersucht wird, auf weitere Informationen wartet oder gelöst wurde.
 
-1. Der **KI-Sprachassistent** kann die neuesten Notizen oder den Fortschritt, die bei Ihrem Fall protokolliert wurden, teilen und so Einblicke in die Aktivität bieten, ohne auf einen Callback oder eine E-Mail zu warten.
+1. Der **KI-Sprachassistent** kann die neuesten Notizen oder den Fortschritt, die bei Ihrem Fall protokolliert wurden, teilen und so Einblicke in Aktivitäten bieten, ohne auf einen Callback oder eine E-Mail zu warten.
 
-1. Bei größeren Ausfällen oder schwerwiegenden Geschäftsauswirkungen kann der Assistent Ihren Fall an die Priorität **[!UICONTROL P1 (Kritisch)]**.
+1. Bei größeren Ausfällen oder schwerwiegenden Geschäftsauswirkungen kann der Assistent Ihren Fall an die Priorität **[!UICONTROL P1 (Kritisch)]** eskalieren.
 
 1. Sie können jederzeit über den Assistenten einen Rückruf von einem Adobe-Supportmitarbeiter anfordern.
 
@@ -63,41 +71,41 @@ Diese Versionshinweise enthalten Aktualisierungen zur Experience League-Unterst�
 
 1. Das neu gestaltete Experience League-Supportportal ist jetzt als Standarderlebnis für alle Benutzenden festgelegt. Beim Zugriff auf das Support-Programm werden Benutzer automatisch zum neu gestalteten Portal weitergeleitet.
 
-1. Die Beschriftung des Benutzeroberflächen-Umschalters wurde von &quot;**[!UICONTROL der neuen Startseite“]** &quot;**[!UICONTROL zum vorherigen Erlebnis“]**.
+1. Die Beschriftung des Benutzeroberflächen-Umschalters wurde von **[!UICONTROL Neue Startseite ausprobieren]** auf **[!UICONTROL Zurück zur vorherigen Version]** aktualisiert, um die Klarheit zu verbessern.
 
-1. Portalvoreinstellungen werden weiterhin basierend auf der Umschaltauswahl **[!UICONTROL Zurück zum vorherigen Erlebnis]** gespeichert und angewendet, sodass Benutzer bei jedem Besuch zu ihrem zuletzt ausgewählten Portalerlebnis weitergeleitet werden.
+1. Portalvoreinstellungen werden basierend auf der **[!UICONTROL -Auswahl Zurück zum vorherigen Erlebnis]** weiterhin gespeichert und angewendet, sodass Benutzer bei jedem Besuch zu ihrem zuletzt ausgewählten Portalerlebnis weitergeleitet werden.
 
-1. Eine neue **[!UICONTROL All Time]**-Option wurde in der **[!UICONTROL Time Range]**-Filter-Dropdown-Liste auf der Seite **[!UICONTROL My Cases]** eingeführt, sodass der vollständige Fall-Verlauf über die letzten 24 Monate hinaus angezeigt werden kann.
+1. Auf der Seite **[!UICONTROL Meine Fälle]** wurde in der Dropdown-Liste **[!UICONTROL Zeitbereich]** eine neue Option **[!UICONTROL Alle Zeiten]** eingeführt, sodass der gesamte Vorgangsverlauf über die letzten 24 Monate hinaus angezeigt werden kann.
 
 1. Das Adobe Commerce **[!UICONTROL System Insights]**-Widget im Formular zur Fallerstellung wurde neu positioniert, sodass es über dem Abschnitt **[!UICONTROL KI-Empfehlungen]** in der rechten Seitenleiste angezeigt wird.
 
 
 ## &#x200B;27. August 2026 - Updates im überarbeiteten Experience League Support-Portal
 
-1. Die Benutzeroberfläche zur Erstellung von Fällen speichert Ihr zuletzt ausgewähltes Erlebnis - **[!UICONTROL Classic Form]** oder **[!UICONTROL AI Chat]**. Wenn **[!UICONTROL AI Chat]** zuletzt verwendet wurde, wird er beim nächsten Erstellen eines Falls automatisch ausgewählt, sodass Sie nicht bei jedem Besuch manuell wechseln müssen.
-1. Anlagen können direkt auf der Seite &quot;**[!UICONTROL &quot; gelöscht werden]** indem Sie das Löschsymbol verwenden, das für jede Anlage angezeigt wird. Diese Funktion ist nicht für abgeschlossene Fälle oder für Workfront-Organisationen verfügbar.
-1. Die Sortierung wird für alle Spalten auf der Seite &quot;**[!UICONTROL Fälle“]**.
-1. **[!UICONTROL KI-Empfehlungen]** sind verfügbar, wenn **[!UICONTROL Admin Console]** bei der Fallerstellung als Produkt ausgewählt wird.
+1. Die Benutzeroberfläche zur Erstellung von Fällen speichert Ihr zuletzt ausgewähltes Erlebnis: **[!UICONTROL Klassisches Formular]** oder **[!UICONTROL KI-Chat]**. Wenn der **[!UICONTROL KI-Chat]** zuletzt verwendet wurde, wird er beim nächsten Erstellen eines Falls automatisch ausgewählt, sodass Sie nicht bei jedem Besuch manuell wechseln müssen.
+1. Anlagen können direkt auf der Seite **[!UICONTROL Details zur Groß-/Kleinschreibung]** gelöscht werden, indem Sie das Löschsymbol verwenden, das für jede Anlage angezeigt wird. Diese Funktion ist nicht für abgeschlossene Fälle oder für Workfront-Organisationen verfügbar.
+1. Die Sortierung wird für alle Spalten auf der Seite **[!UICONTROL Meine Anfragen]** unterstützt.
+1. **[!UICONTROL KI-Empfehlungen]** sind verfügbar, wenn **[!UICONTROL Admin Console]** bei der Erstellung des Falls als Produkt ausgewählt wurde.
 
 ## &#x200B;19. August 2026 - Fallerstellung, meine Fälle und Falldetails sind jetzt im neu gestalteten Experience League Support-Portal verfügbar
 
-1. **[!UICONTROL Open Case]** ist jetzt direkt im neu gestalteten Experience League Support-Portal verfügbar. Kunden können Fälle erstellen und senden, ohne das neu gestaltete Portal verlassen zu müssen.
+1. **[!UICONTROL Offener Fall]** ist jetzt direkt im neu gestalteten Experience League-Support-Portal verfügbar. Kunden können Fälle erstellen und senden, ohne das neu gestaltete Portal verlassen zu müssen.
 
-2. Die Fallerstellung im neu gestalteten Portal umfasst jetzt **[!UICONTROL KI-Chat]**, sodass Kunden ihr Problem im Gespräch beschreiben und beim Erstellen eines Falls Unterstützung erhalten können. Dieser KI-Chat entspricht dem Erlebnis, das zuvor im aktuellen Experience League-Support-Portal verfügbar war (siehe den unten stehenden Eintrag vom 9. Juli 2026).
+2. Die Fallerstellung im neu gestalteten Portal umfasst jetzt den **[!UICONTROL KI-Chat]**, mit dem Kunden ihr Problem im Gespräch beschreiben und beim Erstellen eines Falls Unterstützung erhalten können. Dieser KI-Chat entspricht dem Erlebnis, das zuvor im aktuellen Experience League-Support-Portal verfügbar war (siehe den unten stehenden Eintrag vom 9. Juli 2026).
 
-3. Die Seite **[!UICONTROL Meine Fälle]** wurde mit einer neuen Benutzeroberfläche aktualisiert, die sich vom aktuellen Experience League-Support-Portal unterscheidet. Mit den beiden Umschaltern **[!UICONTROL Meine]** und **[!UICONTROL Meine Organisationsfälle]** können Sie zwischen der Anzeige der von Ihnen gesendeten Fälle und der Anzeige aller in Ihrem Unternehmen gesendeten Fälle wechseln.
+3. Die Seite **[!UICONTROL Meine Fälle]** wurde mit einer neuen Benutzeroberfläche aktualisiert, die sich vom aktuellen Experience League-Support-Portal unterscheidet. Mit zwei Umschaltern - **[!UICONTROL Meine Anfragen]** und **[!UICONTROL Meine Organisationsanfragen]** - können Sie zwischen der Anzeige der von Ihnen gesendeten Fälle und der Anzeige aller in Ihrer Organisation gesendeten Fälle wechseln.
 
-4. Mehrere neue Filter sind auf der Seite **[!UICONTROL Meine Fälle]** verfügbar, ein Upgrade gegenüber den Filteroptionen, die im aktuellen Portal verfügbar sind.
+4. Auf der Seite **[!UICONTROL Meine Fälle]** sind mehrere neue Filter verfügbar, ein Upgrade gegenüber den Filteroptionen, die im aktuellen Portal verfügbar sind.
 
-5. Standardmäßig werden auf der Seite &quot;**[!UICONTROL Fälle]** alle Fälle angezeigt. Verwenden Sie die verfügbaren Filter, um Fälle nach Bedarf einzugrenzen und in die engere Wahl zu ziehen.
+5. Standardmäßig werden auf der Seite **[!UICONTROL Meine Anfragen]** alle Anfragen angezeigt. Verwenden Sie die verfügbaren Filter, um Fälle nach Bedarf einzugrenzen und in die engere Wahl zu ziehen.
 
 6. Die Seite **[!UICONTROL Meine Fälle]** bietet jetzt eine verbesserte Leistung bei schnelleren Ladezeiten.
 
-7. Ein Filter **[!UICONTROL Zeitbereich]** wurde hinzugefügt und verwendet standardmäßig die letzten 3 Monate, um die Seitenladeleistung zu verbessern. Passen Sie den Filter an, um Fälle außerhalb dieses Standardbereichs anzuzeigen.
+7. Ein Filter **[!UICONTROL Zeitbereich]** wurde hinzugefügt und standardmäßig auf die letzten 3 Monate eingestellt, um die Seitenladeleistung zu verbessern. Passen Sie den Filter an, um Fälle außerhalb dieses Standardbereichs anzuzeigen.
 
-8. Die kombinierte Spalte **[!UICONTROL Öffnungsdatum/]**) des aktuellen Portals wurde auf der neu gestalteten Seite **[!UICONTROL Meine Anfragen]** in zwei separate Spalten **[!UICONTROL Öffnungsdatum]** und **[!UICONTROL Abschlussdatum]** aufgeteilt.
+8. Die kombinierte Spalte vom Typ **[!UICONTROL Öffnungs-/Schließungsdatum]** aus dem aktuellen Portal wurde auf der neu gestalteten Seite **[!UICONTROL Meine Fälle]** in zwei separate Spalten aufgeteilt - **[!UICONTROL Öffnungsdatum]** und **[!UICONTROL Schließungsdatum]**.
 
-9. Auf **[!UICONTROL Seite &quot;**&#x200B;[!UICONTROL &#x200B; Fälle“ wurde &#x200B;]&#x200B;**neue Spalte „Letzte Aktualisierung]** hinzugefügt, die das Datum der letzten Aktivität für jeden Fall anzeigt.
+9. Auf der Seite **[!UICONTROL Meine Fälle]** wurde eine neue Spalte **[!UICONTROL Letzte Aktualisierung]** hinzugefügt, die das Datum der letzten Aktivität für jeden Fall anzeigt.
 
 10. Damit wichtige Aktualisierungen leicht oben im Fall-Aktivitäts-Feed verfügbar bleiben, können Sie jetzt Kommentare auf der Seite **[!UICONTROL Falldetails]** anheften.
 
@@ -107,11 +115,11 @@ Diese Versionshinweise enthalten Aktualisierungen zur Experience League-Unterst�
 
 >[!NOTE]
 >
->Mit diesem Update wird der Plan umgesetzt[!UICONTROL &#x200B; „Case Creation], [!UICONTROL My Cases] und [!UICONTROL Case Details] in das neu gestaltete Experience League Support Portal aufzunehmen (siehe den obigen Eintrag vom 26. Mai 2026). Diese Seiten waren nur im aktuellen Experience League Support-Portal verfügbar.
+>Mit diesem Update wird der Plan umgesetzt, [!UICONTROL Fallerstellung], [!UICONTROL Meine Fälle] und [!UICONTROL Falldetails] in das neu gestaltete Experience League-Support-Portal aufzunehmen (siehe den obigen Eintrag vom 26. Mai 2026). Diese Seiten waren nur im aktuellen Experience League Support-Portal verfügbar.
 
 ## &#x200B;23. Juli 2026 - Persistent Portal Preference im neu gestalteten Experience League Support Portal
 
-1. Die Portalvoreinstellung wird jetzt basierend auf Ihrer letzten Auswahl **[!UICONTROL Neue Homepage ausprobieren]** automatisch gespeichert.
+1. Die Portalvoreinstellung wird jetzt automatisch basierend auf Ihrer letzten **[!UICONTROL Auswahl des Umschalters Neue Homepage ausprobieren]** gespeichert.
 
 2. Wenn der Umschalter während der letzten Sitzung aktiviert war, werden Sie bei Ihrer nächsten Anmeldung direkt zum neu gestalteten Portal weitergeleitet, und das alte Portal wird nicht geladen.
 
@@ -143,23 +151,23 @@ Diese Versionshinweise enthalten Aktualisierungen zur Experience League-Unterst�
 
 1. Das neu gestaltete Experience League Support-Portal ist jetzt für Adobe Commerce-Benutzer verfügbar.
 
-1. Wenn der Umschalter **[!UICONTROL Meine Organisation Anfragen]** im Abschnitt **[!UICONTROL Service Analytics]** ausgewählt ist, werden im Abschnitt **[!UICONTROL Meine gesendeten Anfragen]** die drei zuletzt gesendeten Fälle in der gesamten Organisation angezeigt. Wenn Sie **[!UICONTROL Alle Anfragen anzeigen]** auswählen, wird die Seite **[!UICONTROL Meine Organisationsfälle]** im Experience League Support-Portal geöffnet, wobei der Filter **[!UICONTROL Alle Anfragen (Meine Organisation)]** vorausgewählt ist.
+1. Wenn der Umschalter **[!UICONTROL Meine Organisationsfälle]** im Abschnitt **[!UICONTROL Service Analytics]** ausgewählt ist, werden im Abschnitt **[!UICONTROL Meine gesendeten Fälle]** die drei zuletzt gesendeten Fälle angezeigt, die in der gesamten Organisation gesendet wurden. Wenn Sie **[!UICONTROL Alle Anfragen anzeigen]** auswählen, wird die Seite **[!UICONTROL Meine Organisationsanfragen]** im Experience League Support-Portal geöffnet, wobei der Filter **[!UICONTROL Alle Anfragen meiner Organisation]** vorausgewählt ist.
 
-1. Das Diagramm **[!UICONTROL Anzahl der Fälle nach Priorität]** bietet jetzt eine detailliertere Aufschlüsselung beim Bewegen des Mauszeigers. Wenn Sie den Mauszeiger über ein Prioritätssegment bewegen, wird eine QuickInfo angezeigt, die die Gesamtzahl der Fälle sowie die Anzahl der offenen und geschlossenen Fälle anzeigt.
+1. Das Diagramm **[!UICONTROL Anzahl der Fälle nach Priorität]** liefert jetzt eine detailliertere Aufschlüsselung beim Bewegen des Mauszeigers. Wenn Sie den Mauszeiger über ein Prioritätssegment bewegen, wird eine QuickInfo angezeigt, die die Gesamtzahl der Fälle sowie die Anzahl der offenen und geschlossenen Fälle anzeigt.
 
-1. Das **[!UICONTROL Produktstatus]**-Widget unterstützt jetzt die interaktive Produktfilterung. Systemstatuswarnungen können gefiltert werden, indem ein oder mehrere Produkte direkt auf der Startseite ausgewählt werden. Wenn Sie ein Produkt in diesem Widget auswählen, wird es nicht mehr zu [status.adobe.com](http://status.adobe.com/de-de) umgeleitet.
+1. Das Widget **[!UICONTROL Produktstatus]** unterstützt jetzt die interaktive Produktfilterung. Systemstatuswarnungen können gefiltert werden, indem ein oder mehrere Produkte direkt auf der Startseite ausgewählt werden. Die Auswahl eines Produkts in diesem Widget leitet nicht mehr zu [status.adobe.com](http://status.adobe.com) weiter.
 
-1. Das **[!UICONTROL Produktstatus]**-Widget listet Produkte jetzt in einer intuitiveren Reihenfolge auf. Produkte mit aktiven Problemen werden zuerst angezeigt, gefolgt von den übrigen Produkten alphabetisch sortiert.
+1. Das Widget **[!UICONTROL Produktstatus]** listet Produkte jetzt in einer intuitiveren Reihenfolge auf. Produkte mit aktiven Problemen werden zuerst angezeigt, gefolgt von den übrigen Produkten alphabetisch sortiert.
 
 ## &#x200B;28. Mai 2026 - Erweiterung der Funktion [!UICONTROL Callback anfordern]
 
-Die **[!UICONTROL Callback anfordern]**-Funktion ist jetzt für Benutzende von Adobe Journey Optimizer-, Customer Journey Analytics- und Real-Time Customer Data Platform-Produkten verfügbar.
+Die Funktion **[!UICONTROL Callback anfordern]** ist jetzt für Benutzende von Adobe Journey Optimizer-, Customer Journey Analytics- und Real-Time Customer Data Platform-Produkten verfügbar.
 
 ## &#x200B;26. Mai 2026 - Aktualisierung der Benutzeroberfläche des Experience League-Support-Portals
 
 1. Eine neue zentralisierte Startseite bietet eine übersichtliche Ansicht der Support-Aktivitäten, einschließlich der Anzahl der Fälle nach Priorität, der Fälle, die auf Ihre Antwort warten, des Echtzeit-Produktstatus und der Systemwarnungen in einem einzigen Dashboard.
 
-1. Mit **[!UICONTROL Organisationswechsel]** oben links können Sie zwischen Organisationen wechseln. Das Portal aktualisiert automatisch Falldaten, den Produktstatus und Support-Informationen für die ausgewählte Organisation.
+1. Mit dem **[!UICONTROL Organisationswechsel]** oben links können Sie zwischen Organisationen wechseln. Das Portal aktualisiert automatisch Falldaten, den Produktstatus und Support-Informationen für die ausgewählte Organisation.
 
 1. Mit einem Umschalter für das Portal können Sie jederzeit zwischen dem neu gestalteten Portal und dem aktuellen Experience League-Support-Portal wechseln. Beide Erlebnisse bleiben vollständig synchronisiert, sodass Ihre Falldaten auf dem neuesten Stand bleiben.
 
@@ -185,15 +193,15 @@ Die Funktion „Rückruf anfordern“ ist jetzt sowohl für Adobe Commerce als a
 
 1. Erhalten Sie sofort einen KI-gestützten Überblick über Ihren Support-Fall, einschließlich des aktuellen Status, der nächsten Schritte, wichtiger Updates und einer vollständigen Fallzusammenfassung, ohne den gesamten Fallverlauf lesen zu müssen.
 
-1. Eine neue **[!UICONTROL Hilfe anfordern]**-Option bietet Kunden ein zentralisiertes Erlebnis für die nahtlose Zusammenarbeit mit Support-Teams, einschließlich Fehlerbehebung, Callback-Anfragen, Self-Service-dringenden Updates für Probleme und Anfragen an das Management.
+1. Eine neue Option **[!UICONTROL Hilfe abrufen]** bietet ein zentralisiertes Erlebnis für Kunden, damit sie nahtlos mit Support-Teams zusammenarbeiten können. Sie umfasst Fehlerbehebung, Callback-Anfragen, Self-Service-Dringlichkeitsaktualisierungen für Probleme und Anfragen zur Aufmerksamkeit des Managements.
 
-1. **[!UICONTROL Sofortigen Anruf anfordern]** - In P1-kritischen Fällen fordern Sie einen sofortigen Rückruf von einem Mitarbeiter des technischen Supports direkt aus Ihrer Vorgangsliste an. Geben Sie einfach Ihre Telefonnummer und eine kurze Beschreibung Ihres Problems an. Ein Support-Mitarbeiter wird sich melden, sobald er verfügbar ist.
+1. **[!UICONTROL Sofortigen Anruf anfordern]** - In P1-kritischen Fällen fordern Sie einen sofortigen Rückruf von einem Techniker des technischen Supports direkt aus Ihrer Vorgangsliste an. Geben Sie einfach Ihre Telefonnummer und eine kurze Beschreibung Ihres Problems an. Ein Support-Mitarbeiter wird sich melden, sobald er verfügbar ist.
 
-1. **[!UICONTROL Geplanten Anruf anfordern]** - Planen Sie in Fällen mit P2-Dringlichkeit und P3-Wichtigkeit ein Web-Meeting mit einem Mitarbeiter des technischen Supports zu einem für Sie geeigneten Zeitpunkt. Bei der Buchung wird eine Microsoft Teams-Bildschirmfreigabesitzung mit allen Besprechungsdetails bestätigt.
+1. **[!UICONTROL Geplanten Anruf anfordern]** - In dringenden Fällen der Kategorie „P2“ und „P3“ sollten Sie ein Web-Meeting mit einem Mitarbeiter des technischen Supports zu einem für Sie geeigneten Zeitpunkt einberufen. Bei der Buchung wird eine Microsoft Teams-Bildschirmfreigabesitzung mit allen Besprechungsdetails bestätigt.
 
-1. **[!UICONTROL Änderung der Dringlichkeit von Problemen]** - Bei Fällen mit dem Schweregrad „P3-wichtig“ und „P4-Gering“ können Sie die Priorität Ihrer Fälle durch Self-Service von „P4-Gering“ auf „P2-Dringend“ erhöhen, indem Sie eine kurze Begründung angeben. Eine Änderung der Prioritätsanfrage kann erfolgen, ohne dass das Ticket zu einer Neuzuweisung führt.
+1. **[!UICONTROL Änderung der Dringlichkeit von Problemen]** - Bei Fällen von Typ 3 oder 4 mit untergeordneter Bedeutung eskalieren Sie durch Self-Service die Priorität Ihrer Fälle von P 4 mit untergeordneter Bedeutung auf P 2 mit dringender Dringlichkeit, indem Sie eine kurze Begründung angeben. Eine Änderung der Prioritätsanfrage kann erfolgen, ohne dass das Ticket zu einer Neuzuweisung führt.
 
-1. **[!UICONTROL Ich habe ein Problem nicht aufgeführt]** - Erhöhen Sie für alle Prioritäten eine Eskalation für alle Szenarien, die nicht von den oben genannten Optionen abgedeckt werden, wie **[!UICONTROL Zeit bis zur Behebung]**, **[!UICONTROL Behebung entsprach nicht den Erwartungen]**, **[!UICONTROL Kommunikationsfähigkeiten von Agenten]** oder **[!UICONTROL technisches Wissen von Agenten]**.
+1. **[!UICONTROL Ich habe ein Problem, das nicht aufgelistet ist]** - Lösen Sie für alle Prioritäten eine Eskalation für alle Szenarien aus, die nicht von den oben genannten Optionen abgedeckt sind, z. B. **[!UICONTROL Zeit bis zur Lösung]**, **[!UICONTROL Die Lösung entsprach nicht den Erwartungen]**, **[!UICONTROL Kommunikationsfähigkeiten von Agenten]** oder **[!UICONTROL Technisches Wissen von Agenten]**.
 
 ### Systemeinblicke bei der Erstellung von Fällen für Adobe Commerce
 
@@ -213,26 +221,26 @@ Die Funktion **[!UICONTROL Callback anfordern]** ist jetzt für Benutzende von A
 
 ## &#x200B;8. April 2026 - Erweiterung der Funktion [!UICONTROL Callback anfordern]
 
-Die **[!UICONTROL Callback anfordern]**-Funktion ist jetzt für Benutzende von Marketo-Produkten verfügbar.
+Die Funktion **[!UICONTROL Callback anfordern]** ist jetzt für Benutzende von Marketo-Produkten verfügbar.
 
 ## &#x200B;30. März 2026 - Verbessertes Antragsformular
 
-![Neu](../adobe-support-tools-guide/assets/new.svg) Das Fallformular ist in einen geführten Fluss unterteilt, der Benutzenden hilft zu verstehen, welche Informationen in den einzelnen Phasen erforderlich sind:
+![Neu](../adobe-support-tools-guide/assets/new.svg) Das Fallformular ist in einen geführten Fluss unterteilt, der Benutzern dabei hilft zu verstehen, welche Informationen in den einzelnen Phasen erforderlich sind:
 
 - [!UICONTROL Produktauswahl]
 - [!UICONTROL Problembeschreibung]
 - [!UICONTROL Systeminformationen]
 - [!UICONTROL Priorität und geschäftliche Auswirkungen]
-- [!UICONTROL Kontaktinformationen und Watchers-Liste]
+- [!UICONTROL Kontaktinformationen und Beobachterliste]
 - [!UICONTROL Überprüfen und Senden]
 
-![Neu](../adobe-support-tools-guide/assets/new.svg) Es wurde eine automatische Titelgenerierung auf der Grundlage von **[!UICONTROL Problembeschreibung]** hinzugefügt, sodass der Titel automatisch generiert werden kann, während Benutzenden weiterhin die Möglichkeit gegeben wird, ihn vor dem Senden der Anfrage zu bearbeiten.
+![Neu](../adobe-support-tools-guide/assets/new.svg) hat eine automatische Titelgenerierung auf der Grundlage der **[!UICONTROL Problembeschreibung]** hinzugefügt, sodass der Titel automatisch generiert werden kann, während den Benutzern die Möglichkeit gegeben wird, ihn vor dem Senden der Anfrage zu bearbeiten.
 
-![Neu](../adobe-support-tools-guide/assets/new.svg) Ein **[!UICONTROL hinzugefügt„Ist das Problem reproduzierbar?“]** Option zur Verbesserung der Fehlerbehebung. Wenn Benutzer **[!UICONTROL Ja]** auswählen, werden sie aufgefordert, die Schritte zur Reproduktion des Problems anzugeben. Wenn *Nein* ausgewählt ist, können Benutzer mit der Fallübermittlung fortfahren.
+![Neu](../adobe-support-tools-guide/assets/new.svg) hat ein **[!UICONTROL hinzugefügt„Ist das Problem reproduzierbar?“]** Option zur Verbesserung der Fehlerbehebung. Wenn Benutzer **[!UICONTROL Ja]** auswählen, werden sie aufgefordert, die Schritte zur Reproduktion des Problems anzugeben. Wenn *Nein* ausgewählt ist, können Benutzer mit der Fallübermittlung fortfahren.
 
-![Neu](../adobe-support-tools-guide/assets/new.svg) Es wurde eine Option hinzugefügt, die angibt, ob kürzlich Änderungen an der Umgebung oder Instanz vorgenommen wurden. Wenn **[!UICONTROL Ja]** ausgewählt ist, werden Benutzer aufgefordert, zusätzliche Details zu den Änderungen anzugeben.
+![Neu](../adobe-support-tools-guide/assets/new.svg) hat eine Option hinzugefügt, um anzugeben, ob kürzlich Änderungen an der Umgebung oder Instanz vorgenommen wurden. Wenn **[!UICONTROL Ja]** ausgewählt ist, werden Benutzer aufgefordert, zusätzliche Details zu den Änderungen anzugeben.
 
-![Neu](../adobe-support-tools-guide/assets/new.svg) Hinzugefügt **Zusätzliche Felder [!UICONTROL Umgebungskontext] für** Produkte zur Erfassung kritischer Details:
+![Neu](../adobe-support-tools-guide/assets/new.svg) hat **zusätzliche [!UICONTROL Umgebungskontext] Felder** für berechtigte Produkte hinzugefügt, um kritische Details zu erfassen:
 
 - **Marketo**
   - Munchkin-ID
@@ -260,21 +268,21 @@ Die **[!UICONTROL Callback anfordern]**-Funktion ist jetzt für Benutzende von M
   - Verbindungs-ID/Fehlermeldung/Code
   - Datenansichts-ID
 
-![Neu](../adobe-support-tools-guide/assets/new.svg) Es wurde ein **KI-gesteuertes [!UICONTROL Recommendations-Bedienfeld]** hinzugefügt, um hilfreiche Anleitungen anzuzeigen, ohne den Prozess zur Fallerstellung zu unterbrechen.
+![Neu](../adobe-support-tools-guide/assets/new.svg) Ein **KI-gesteuertes [!UICONTROL Recommendations-Bedienfeld]** wurde hinzugefügt, um hilfreiche Anleitungen anzuzeigen, ohne den Ablauf bei der Fallerstellung zu unterbrechen.
 
-![Neu](../adobe-support-tools-guide/assets/new.svg) Es wurde ein Schritt **[!UICONTROL Zusammenfassung überprüfen]** hinzugefügt, um eine konsolidierte Ansicht aller eingegebenen Informationen bereitzustellen und Benutzern Folgendes zu ermöglichen:
+![Neu](../adobe-support-tools-guide/assets/new.svg) Es wurde ein Schritt **[!UICONTROL Zusammenfassung überprüfen]** hinzugefügt, um eine konsolidierte Ansicht aller eingegebenen Informationen zu erhalten und Benutzern Folgendes zu ermöglichen:
 
 - Falldetails an einem Ort überprüfen
 - Zurück zu den vorherigen Schritten, um Änderungen vorzunehmen
 - Zurück zur Zusammenfassung ohne Verlust des Fortschritts
 
-![Korrigieren](../adobe-support-tools-guide/assets/fix.svg) Das Feld „Fallbeschreibung“ wurde in &quot;*[!UICONTROL &quot; umbenannt, um]* Klarheit zu verbessern.
+![Fehlerbehebung](../adobe-support-tools-guide/assets/fix.svg) Umbenanntes Feld für Fallbeschreibung in *[!UICONTROL „Bitte beschreiben Sie das Problem“]*, um die Klarheit zu verbessern.
 
 ![Korrigieren](../adobe-support-tools-guide/assets/fix.svg) Es wurden Sternchen (*) als obligatorische Feldindikatoren hinzugefügt, um die Vollständigkeit sicherzustellen und Fehler bei der Übermittlung zu reduzieren.
 
 ## &#x200B;18. März 2026 - Erweiterung der Funktion [!UICONTROL Callback anfordern]
 
-Experience League bietet jetzt die Option **[!UICONTROL Callback anfordern]**, die eine Self-Service-Planung von Web-Meetings mit Funktionen zur Bildschirmfreigabe für eine schnellere Problembehebung ermöglicht.
+Experience League bietet jetzt die Option **[!UICONTROL Callback anfordern]**, die eine Planung von Webmeetings per Self-Service ermöglicht, mit Funktionen zur Bildschirmfreigabe, um die Problembehebung zu beschleunigen.
 
 - Diese Funktion ist für Adobe Experience Manager, Campaign und Workfront verfügbar.
 - Kunden können Meetings nach Bedarf planen und sofort Einladungen erhalten.
