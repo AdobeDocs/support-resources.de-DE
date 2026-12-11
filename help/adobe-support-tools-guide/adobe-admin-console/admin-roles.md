@@ -36,7 +36,7 @@ Die Verwaltungshierarchie kann verwendet werden, um die individuellen Anforderun
 
 >[!NOTE]
 >
->Die Administrationshierarchie gilt nicht für Teams und Kunden. Teams-Kunden haben eine einzelne **Systemadministrator**-Rolle. Der Vertragseigentümer (_zuvor als **Primärer Administrator**_bezeichnet) ist der Systemadministrator mit Zugriff auf die Vertragsdetails und den Abrechnungsverlauf. Wenn Sie der aktuelle Vertragseigentümer sind, können Sie einen vorhandenen Systemadministrator (_ früher als **sekundärer Administrator**_ bezeichnet) als Vertragseigentümer benennen.
+>Die Administrationshierarchie gilt nicht für Teams und Kunden. Teams-Kunden haben eine einzelne **Systemadministrator**-Rolle. Der Vertragseigentümer (_zuvor als **Primärer Administrator**&#x200B;_bezeichnet) ist der Systemadministrator mit Zugriff auf die Vertragsdetails und den Abrechnungsverlauf. Wenn Sie der aktuelle Vertragseigentümer sind, können Sie einen vorhandenen Systemadministrator (_ früher als **sekundärer Administrator**&#x200B;_ bezeichnet) als Vertragseigentümer benennen.
 
 ![Administratorbild](../assets/storage_admin.png)
 
