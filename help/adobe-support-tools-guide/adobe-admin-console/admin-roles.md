@@ -36,20 +36,20 @@ Die Verwaltungshierarchie kann verwendet werden, um die individuellen Anforderun
 
 >[!NOTE]
 >
->Die Administrationshierarchie gilt nicht für Teams und Kunden. Team-Kunden haben nur eine **(**). Der Vertragseigentümer (_früher als **Primärer Administrator**&#x200B;_bezeichnet) ist der Systemadministrator mit Zugriff auf die Vertragsdetails und den Abrechnungsverlauf. Wenn Sie der aktuelle Vertragseigentümer sind, können Sie einen vorhandenen Systemadministrator (_ früher als &quot;**Administrator“ bezeichnet**&#x200B;_ als Vertragseigentümer benennen.
+>Die Administrationshierarchie gilt nicht für Teams und Kunden. Teams-Kunden haben eine einzelne **Systemadministrator**-Rolle. Der Vertragseigentümer (_zuvor als **Primärer Administrator**&#x200B;_bezeichnet) ist der Systemadministrator mit Zugriff auf die Vertragsdetails und den Abrechnungsverlauf. Wenn Sie der aktuelle Vertragseigentümer sind, können Sie einen vorhandenen Systemadministrator (_ früher als **sekundärer Administrator**&#x200B;_ bezeichnet) als Vertragseigentümer benennen.
 
-![Admin-Bild](../assets/storage_admin.png)
+![Administratorbild](../assets/storage_admin.png)
 
 _Administratorrollen-Hierarchie_
 
 | Rolle | Beschreibung |
 |--- |--- |
-| **Systemadministrator** | Hauptbenutzer für das Unternehmen; darf alle Verwaltungsaufgaben in der Admin Console ausführen.<br>Außerdem hat er die Berechtigung, die folgenden Verwaltungsfunktionen an andere Benutzer zu delegieren: Produktadministrator, Produktprofiladministrator, Benutzergruppenadministrator, Bereitstellungs-Administrator und Support-Administrator. |
+| **Systemadministrator** | Hauptbenutzer für das Unternehmen; darf alle Verwaltungsaufgaben in der Admin Console ausführen.<br>Außerdem berechtigt zum Delegieren der folgenden Verwaltungsfunktionen an andere Benutzer: Produktadministrator, Produktprofiladministrator, Benutzergruppenadministrator, Bereitstellungs-Administrator und Support-Administrator. |
 | **Produktadministrator** | Verwaltet die Produkte, die diesem Administrator zugewiesen sind, sowie alle zugehörigen Verwaltungsfunktionen, darunter:<ul><li>Produktprofile erstellen</li><li>Hinzufügen von Benutzern und Benutzergruppen zur Organisation, aber nicht Entfernen dieser Benutzer und Gruppen</li><li>Hinzufügen oder Entfernen von Benutzenden und Benutzergruppen aus Produktprofilen</li><li>Hinzufügen oder Entfernen von Produktprofil-Administrierenden aus Produktprofilen</li><li>Hinzufügen oder Entfernen anderer Produktadministratoren aus dem Produkt</li><li>Hinzufügen oder Entfernen von Gruppenadministratoren aus Gruppen</li></ul> |
 | **Produktprofil-Admin** | Verwaltet die Produktprofilbeschreibungen, die diesem Administrator zugewiesen sind, sowie alle zugehörigen Verwaltungsfunktionen, einschließlich:<ul><li>Hinzufügen von Benutzern und Benutzergruppen zur Organisation, aber nicht Entfernen dieser Benutzer und Gruppen</li><li>Hinzufügen oder Entfernen von Benutzenden und Benutzergruppen aus Produktprofilen</li><li>Zuweisen oder Widerrufen von Produktberechtigungen zu Benutzern und Benutzergruppen aus Produktprofilen</li><li>Verwalten von Produktrollen von Benutzern und Benutzergruppen für Produktprofile |
 | **Benutzergruppen-Administrator** | Verwaltet die Benutzergruppenbeschreibungen, die diesem Administrator zugewiesen sind, sowie alle zugehörigen Verwaltungsfunktionen, darunter:<ul><li>Benutzer zu Gruppen hinzufügen oder daraus entfernen</li><li>Hinzufügen oder Entfernen von Benutzergruppen-Administrierenden aus Gruppen |
 | **Bereitstellungs-Admin** | Erstellt, verwaltet und stellt Softwarepakete und Aktualisierungen für Endbenutzer bereit. |
-| **Support-Admin** | Nicht-administrative Rolle, die Zugriff auf Support-bezogene Informationen hat, z. B. vom Kunden gemeldete Problemberichte. |
+| **Support-Administrator** | Nicht-administrative Rolle, die Zugriff auf Support-bezogene Informationen hat, z. B. vom Kunden gemeldete Problemberichte. |
 | **Speicheradministrator** | Verwaltet die Speicherverwaltung der Organisation. Der Administrator kann den Speicherverbrauch von aktiven und inaktiven Benutzern anzeigen und Inhalte an andere Empfänger übertragen. |
 
 Eine detaillierte Liste der Berechtigungen für jede Administratorrolle finden Sie unter [Berechtigungen](#enterprise-admins-permissions-matrix).
@@ -58,15 +58,15 @@ Eine detaillierte Liste der Berechtigungen für jede Administratorrolle finden S
 
 Gilt für: Adobe Enterprise-Kunden.
 
-Als Administrator können Sie anderen Benutzern eine Administratorrolle zuweisen und ihnen dieselben Berechtigungen wie Ihnen zuweisen. Ebenso können Sie Berechtigungen für eine Rolle unter Ihrer Administratorrolle in der Hierarchie gewähren, wie [&#x200B; oben beschrieben](#administrative-hierarchy). Beispielsweise können Sie als Produktadministrator einem Benutzer Produktadministratorberechtigungen oder Produktprofil-Administratorberechtigungen erteilen, jedoch keine Bereitstellungs-Administratorberechtigungen. Die Berechtigungen für die Admin Console finden Sie in der [Berechtigungsmatrix](#enterprise-admins-permissions-matrix).
+Als Administrator können Sie anderen Benutzern eine Administratorrolle zuweisen und ihnen die gleichen Berechtigungen gewähren, die Sie haben, oder Berechtigungen für eine Rolle unter Ihrer Administratorrolle in der Hierarchie, wie oben [beschrieben](#administrative-hierarchy). Beispielsweise können Sie als Produktadministrator einem Benutzer Produktadministratorberechtigungen oder Produktprofil-Administratorberechtigungen erteilen, jedoch keine Bereitstellungs-Administratorberechtigungen. Die Berechtigungen für die Admin Console finden Sie in der [Berechtigungsmatrix](#enterprise-admins-permissions-matrix).
 
 So fügen Sie einen Administrator hinzu oder laden ihn ein:
 
-1. Wählen Sie in der [&#128279;](https://adminconsole.adobe.com/)**&#x200B;** die Option **[!UICONTROL Benutzer]** > **[!UICONTROL Administratoren]**.
+1. Wählen Sie in der **[Adobe Admin Console](https://adminconsole.adobe.com/)** **[!UICONTROL Benutzer]** > **[!UICONTROL Administratoren]**.
 
-   Alternativ können Sie zum entsprechenden Produkt, Produktprofil oder zur entsprechenden Benutzergruppe gehen und zur Registerkarte **[!UICONTROL Administratoren]** navigieren.
+   Alternativ können Sie zum entsprechenden Produkt, Produktprofil oder zur entsprechenden Benutzergruppe navigieren und zur Registerkarte **[!UICONTROL Administratoren]** gehen.
 
-1. Klicken Sie **[!UICONTROL Admin hinzufügen]**.
+1. Klicken Sie auf **[!UICONTROL Admin hinzufügen]**.
 1. Geben Sie einen Namen oder eine E-Mail-Adresse ein. Sie können nach vorhandenen Benutzern suchen oder einen neuen Benutzer hinzufügen, indem Sie eine gültige E-Mail-Adresse angeben und die Informationen auf dem Bildschirm ausfüllen.
 1. Klicken Sie auf **[!UICONTROL Weiter]**. Eine Liste mit Administratorrollen wird angezeigt.
 
@@ -75,7 +75,7 @@ So fügen Sie einen Administrator hinzu oder laden ihn ein:
    >* Die Optionen auf diesem Bildschirm hängen von Ihrem Konto und Ihrer Administratorrolle ab. Sie können entweder dieselben Berechtigungen wie Sie selbst gewähren oder Berechtigungen für eine Rolle in der Hierarchie gewähren, die Ihnen untergeordnet ist.
    >* Als System-Admin eines Teams können Sie nur eine einzige Admin-Rolle zuweisen: Systemadmin.
 
-1. Eine oder mehrere Administratorrollen auswählen.
+1. Select - eine oder mehrere Administratorrollen.
 1. Wählen Sie für Administratortypen wie „Produktadministrator“, „Produktprofiladministrator“ und „Benutzergruppenadministrator“ die jeweiligen Produkte, Profile und Gruppen aus.
 
    >[!NOTE]
@@ -86,13 +86,13 @@ So fügen Sie einen Administrator hinzu oder laden ihn ein:
 
 1. Überprüfen Sie die dem Benutzer zugewiesenen Administratorrollen und klicken Sie auf **[!UICONTROL Speichern]**.
 
-Der Benutzer erhält eine E-Mail-Einladung zu den neuen Administratorrechten von `message@adobe.com`.
+Der Benutzer erhält eine E-Mail-Einladung zu den neuen Administratorberechtigungen von `message@adobe.com`.
 
-Benutzer müssen in der E **[!UICONTROL Mail auf]** Erste Schritte“ klicken, um der Organisation beizutreten. Wenn neue Admins den Link **[!UICONTROL Erste Schritte]** in der E-Mail-Einladung nicht verwenden, können sie sich nicht bei Admin Console anmelden.
+Benutzer müssen in der E-Mail auf **[!UICONTROL Erste Schritte]** klicken, um der Organisation beizutreten. Wenn neue Admins den Link **[!UICONTROL Erste Schritte]** in der E-Mail-Einladung nicht verwenden, können sie sich nicht bei Admin Console anmelden.
 
 Im Rahmen des Anmeldevorgangs werden Benutzende möglicherweise aufgefordert, ein Adobe-Profil einzurichten, wenn sie noch keines haben. Wenn Benutzende mehrere Profile mit ihrer E-Mail-Adresse verknüpft haben, müssen sie „Team beitreten“ auswählen (wenn dazu aufgefordert) und dann das mit der neuen Organisation verknüpfte Profil auswählen.
 
-![Bild mit Administratorrechten](../assets/admin-get-started-email.png)
+Bild mit ![Administratorrechten](../assets/admin-get-started-email.png)
 
 ## Team-Administrator hinzufügen {#add-admin-teams}
 
@@ -102,13 +102,13 @@ Als Administrator können Sie die Systemadministratorrolle anderen Benutzern zuw
 
 So fügen Sie einen Systemadministrator hinzu oder laden ihn ein:
 
-1. Wählen Sie in der **&#x200B;**&#x200B;die Option **[!UICONTROL Benutzer]** > **[!UICONTROL Administratoren]**.
+1. Wählen Sie in der **[!UICONTROL Adobe Admin Console]** **[!UICONTROL Benutzer]** > **[!UICONTROL Administratoren]**.
 
    Eine Liste der vorhandenen Administratoren wird angezeigt.
 
-1. Klicken Sie **[!UICONTROL Admin hinzufügen]**.
+1. Klicken Sie auf **[!UICONTROL Admin hinzufügen]**.
 
-   Der **[!UICONTROL „Administrator hinzufügen]** wird angezeigt.
+   Der Bildschirm **[!UICONTROL Administrator hinzufügen]** wird angezeigt.
 
 1. Geben Sie einen Namen oder eine E-Mail-Adresse ein. Sie können nach vorhandenen Benutzern suchen oder einen neuen Benutzer hinzufügen, indem Sie eine gültige E-Mail-Adresse angeben und die Informationen auf dem Bildschirm ausfüllen.
 
@@ -118,12 +118,12 @@ So fügen Sie einen Systemadministrator hinzu oder laden ihn ein:
 
 ![Team-Admin-Bild](../assets/teams-admin.png)
 
-Da alle Benutzenden in einer Team-Organisation Business-ID-Benutzende sind, erhalten sie eine E-Mail-Einladung zu den neuen Administratorrechten von `message@adobe.com`.
-Benutzer müssen in der E&#x200B;**[!UICONTROL Mail auf]** Erste Schritte“ klicken, um der Organisation beizutreten.
+Da alle Benutzer in einer Team-Organisation Business-ID-Benutzer sind, erhalten sie eine E-Mail-Einladung zu den neuen Administratorrechten von `message@adobe.com`.
+Benutzer müssen in der E-Mail auf **[!UICONTROL Erste Schritte]** klicken, um der Organisation beizutreten.
 
 Im Rahmen des Anmeldevorgangs werden Benutzende möglicherweise aufgefordert, ein Adobe-Profil einzurichten, wenn sie noch keines haben. Wenn Benutzende mehrere Profile mit ihrer E-Mail-Adresse verknüpft haben, müssen sie „Team beitreten“ auswählen (wenn dazu aufgefordert) und dann das mit der neuen Organisation verknüpfte Profil auswählen.
 
-![Bild mit Administratorrechten](../assets/admin-get-started-email.png)
+Bild mit ![Administratorrechten](../assets/admin-get-started-email.png)
 
 ## Administratorrolle des Unternehmens bearbeiten
 
@@ -133,12 +133,12 @@ Als Administrator können Sie die Administratorrolle für einen anderen Administ
 
 So bearbeiten Sie Administratorrollen:
 
-1. Wählen Sie in der **&#x200B;**&#x200B;die Option **[!UICONTROL Benutzer]** > **[!UICONTROL Administratoren]**. Die Liste der vorhandenen Administratoren wird angezeigt.
+1. Wählen Sie in der **[!UICONTROL Adobe Admin Console]** **[!UICONTROL Benutzer]** > **[!UICONTROL Administratoren]**. Die Liste der vorhandenen Administratoren wird angezeigt.
 
-   Alternativ können Sie zum entsprechenden Produkt, Produktprofil oder zur entsprechenden Benutzergruppe gehen und zur Registerkarte **[!UICONTROL Administratoren]** navigieren.
+   Alternativ können Sie zum entsprechenden Produkt, Produktprofil oder zur entsprechenden Benutzergruppe navigieren und zur Registerkarte **[!UICONTROL Administratoren]** gehen.
 
 1. Klicken Sie auf den Namen des Admins, der bearbeitet werden soll.
-1. Klicken Sie **[!UICONTROL Abschnitt Benutzerdetails]** auf ![Symbol](../assets/one-console-ellipses.png) und wählen Sie **Administratorrechte** und **[!UICONTROL Administratorrechte bearbeiten]**.
+1. Klicken Sie im **[!UICONTROL Benutzerdetails]** für den Abschnitt **Administratorrechte** auf ![Symbol](../assets/one-console-ellipses.png) und wählen Sie **[!UICONTROL Administratorrechte bearbeiten]**.
 
    ![Administratorrechte bearbeiten](../assets/admin-rights-section.png)
 
@@ -152,11 +152,11 @@ Als Team-Systemadministrator können Sie die Systemadministratorprivilegien ande
 
 So widerrufen Sie Systemadministratorberechtigungen:
 
-1. Wählen Sie in der **&#x200B;**&#x200B;die Option **[!UICONTROL Benutzer]** > **[!UICONTROL Administratoren]**.
+1. Wählen Sie in der **[!UICONTROL Adobe Admin Console]** **[!UICONTROL Benutzer]** > **[!UICONTROL Administratoren]**.
 
    Die Liste der vorhandenen Administratoren wird angezeigt.
 
-1. Klicken Sie **[!UICONTROL &quot;]**&quot; auf ![Symbol](../assets/one-console-ellipses.png) rechts neben dem Abschnitt **[!UICONTROL Administratorrechte]** und wählen Sie **[!UICONTROL Administratorrechte bearbeiten]**.
+1. Klicken Sie im **[!UICONTROL Benutzerdetails]** auf ![Symbol](../assets/one-console-ellipses.png) rechts neben dem Abschnitt **[!UICONTROL Administratorrechte]** und wählen Sie **[!UICONTROL Administratorrechte bearbeiten]**.
 
    ![Administratorrechte bearbeiten](../assets/admin-rights-section.png)
 
@@ -166,7 +166,7 @@ So widerrufen Sie Systemadministratorberechtigungen:
 
 Gilt für: Adobe Teams Enterprise-Kunden.
 
-Um Admin-Berechtigungen zu entziehen, wählen Sie einen Benutzer aus und klicken Sie dann auf **[!UICONTROL Admin entfernen]**.
+Um die Administratorberechtigungen zu entziehen, wählen Sie einen Benutzer aus und klicken Sie dann auf **[!UICONTROL Administrator entfernen]**.
 
 ![Administratorbild entfernen](../assets/remove-admin.png)
 
