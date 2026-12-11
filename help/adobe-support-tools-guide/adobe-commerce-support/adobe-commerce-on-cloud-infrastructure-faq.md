@@ -56,7 +56,7 @@ Senden Sie für Pro Staging und Produktion ein Adobe Commerce Support-Ticket bei
 
 Adobe übernimmt die infrastrukturseitigen Änderungen. Ihr Team muss `.magento/services.yaml` und `.magento.app.yaml` nach Bedarf aktualisieren und dann die Projektkonfiguration bereitstellen, damit die Änderung wirksam wird.
 
-Siehe [Dienste konfigurieren](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/service/services-yaml).
+Siehe [Dienste konfigurieren](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/configure/service/services-yaml).
 
 #### Kann ich einen Wechsel des Pro Staging Service im Voraus planen?
 
@@ -70,7 +70,7 @@ Adobe Infrastructure muss mindestens 48 Geschäftsstunden im Voraus angekündigt
 - Warten Sie auf die endgültige Bestätigung durch den Adobe-Support, bevor Sie die Änderung planen.
 - Adobe empfiehlt während des Wechsels den Wartungsmodus.
 
-Siehe [Best Practices für Services aktualisieren](https://experienceleague.adobe.com/en/docs/commerce-operations/implementation-playbook/best-practices/maintenance/update-services).
+Siehe [Best Practices für Services aktualisieren](https://experienceleague.adobe.com/de/docs/commerce-operations/implementation-playbook/best-practices/maintenance/update-services).
 
 ### &#x200B;2. Service-Upgrades und Zuständigkeiten
 
@@ -88,7 +88,7 @@ Ja. Mehrere Dienste, wie MariaDB, Redis/Valley, OpenSearch und RabbitMQ, können
 - Einige Datenbank-Upgrades erfordern zunächst ein Betriebssystem-Upgrade.
 - Testen Sie die kombinierte Änderung in Pro Staging und bestätigen Sie dann den Produktionsplan und das Wartungsfenster mit dem Adobe-Support.
 
-Siehe [Commerce-Version aktualisieren](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version).
+Siehe [Commerce-Version aktualisieren](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version).
 
 #### Kann ich die Services in Pro Integration selbst aktualisieren?
 
@@ -108,13 +108,13 @@ Nein. Ausstehende Nachrichten überleben ein RabbitMQ-Upgrade nicht garantiert. 
 
 Ihre Produkt- und Katalogdaten sind sicher, da sie in der Commerce-Datenbank und nicht in OpenSearch gespeichert werden. Die Suchindizes werden jedoch nicht zuverlässig übertragen und müssen nach dem Upgrade mit einer vollständigen Neuindizierung neu erstellt werden. Bis zum Abschluss der Neuindizierung fehlen Produkte möglicherweise in den Such- und Kategorieergebnissen. Planen Sie daher das Upgrade und die Neuindizierung außerhalb der Spitzenzeiten. Die Neuindizierungszeit hängt von der Kataloggröße ab, von Minuten für kleine Kataloge bis zu ein paar Stunden für große Kataloge.
 
-Siehe [Einrichten des OpenSearch-Service](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/service/opensearch).
+Siehe [Einrichten des OpenSearch-Service](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/configure/service/opensearch).
 
 #### Werden meine Sitzungen und mein Cache beim Wechsel von Redis nach Valley beibehalten?
 
 Nein. Den Schalter so behandeln, als würde er einen neuen Cache erstellen. Vorhandene Cache- und Sitzungsdaten werden nicht garantiert beibehalten, und Benutzer werden nach der Migration abgemeldet. Planen Sie die Änderung für ein Fenster mit geringem Traffic.
 
-Siehe [Einrichten des Valkey-Service](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/service/valkey).
+Siehe [Einrichten des Valkey-Service](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/configure/service/valkey).
 
 ### &#x200B;3. Ausfallzeiten und Upgrade-Vorbereitung
 
@@ -126,7 +126,7 @@ Nein. Adobe garantiert keine Ausfallzeiten bei Service-Upgrades. Planen Sie ein 
 
 Ein Techniker Ihres Teams oder Implementierungspartners muss während des geplanten Produktions-Upgrades online und verfügbar bleiben, um sich mit dem Adobe Support abzustimmen, den Wartungsmodus zu aktivieren und nach Bedarf bereitzustellen sowie kritische Anwendungs- und Business-Workflows zu validieren. Diese Anforderung wird durch die Planung während einer verkehrsarmen Zeit oder durch die Aktivierung des Wartungsmodus nicht ersetzt.
 
-Siehe [Kundenverfügbarkeit während Upgrades](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version#customer-availability-during-upgrades).
+Siehe [Kundenverfügbarkeit während Upgrades](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version#customer-availability-during-upgrades).
 
 #### Sind die Storefront und der Admin weiterhin verfügbar?
 
@@ -149,7 +149,7 @@ Stellen Sie sicher, dass `.magento/services.yaml` die aktualisierten Dienstversi
 
 Stellen Sie die Umgebung bereit, nachdem Adobe die Service-Änderung abgeschlossen hat, selbst wenn sich die Commerce-Anwendungsversion nicht geändert hat. Für OpenSearch planen Sie eine vollständige Neuindizierung. Stellen Sie für RabbitMQ erneut bereit, um die Nachrichtenwarteschlangen neu zu initialisieren. Anschließend sollte Ihr Team die Storefront, den Admin und kritische Anwendungs-Workflows testen, bevor das Upgrade abgeschlossen ist.
 
-Siehe [Commerce-Version aktualisieren](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version).
+Siehe [Commerce-Version aktualisieren](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version).
 
 ### &#x200B;4. Betriebssystemwartung
 
@@ -175,7 +175,7 @@ Eine routinemäßige Wartung ist erforderlich. Wenn das vorgeschlagene Datum ein
 
 Aus Sicherheitsgründen gibt Adobe die spezifischen Paketdetails nicht weiter. Alle Aktualisierungen werden anhand der Adobe Commerce-Systemanforderungen validiert.
 
-Siehe [Systemanforderungen](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/system-requirements).
+Siehe [Systemanforderungen](https://experienceleague.adobe.com/de/docs/commerce-operations/installation-guide/system-requirements).
 
 ### &#x200B;5. Sicherungen und Wiederherstellung
 
@@ -183,13 +183,13 @@ Siehe [Systemanforderungen](https://experienceleague.adobe.com/en/docs/commerce-
 
 Ein Downgrade oder Rollback ist nicht standardmäßig und gilt als letztes Mittel. Adobe prüft nach der Bewertung der Risiken und des Wiederherstellungsplans, ob dies technisch machbar und angemessen ist. Senden Sie ein Support-Ticket, um die Optionen zu besprechen. Ein heruntergestufter Datenbank-Service beginnt leer, sodass Ihr Team die Daten aus einem vom Kunden erstellten Datenbank-Backup oder Dump wiederherstellen muss. Erstellen und validieren Sie Ihre Datenbank- und Code-Backups vor dem Upgrade und aktivieren Sie den Wartungsmodus in Abstimmung mit dem Adobe-Support.
 
-Siehe [Sicherung (Momentaufnahme) in Cloud: FAQ](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/faq/backup-snapshot-on-cloud-faq#preparing-for-an-upgrade).
+Siehe [Sicherung (Momentaufnahme) in Cloud: FAQ](https://experienceleague.adobe.com/de/docs/commerce-knowledge-base/kb/faq/backup-snapshot-on-cloud-faq#preparing-for-an-upgrade).
 
 #### Wie erstelle ich eine manuelle Sicherung?
 
-Erstellen Sie für die Starter- und Pro-Integration ein manuelles Backup über die Cloud-Konsole oder einen Snapshot über die Cloud-CLI. Sie müssen über eine [Administratorrolle](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/user-access) für die Umgebung verfügen. Eine manuelle Sicherung kann innerhalb von sieben Tagen wiederhergestellt werden.
+Erstellen Sie für die Starter- und Pro-Integration ein manuelles Backup über die Cloud-Konsole oder einen Snapshot über die Cloud-CLI. Sie müssen über eine [Administratorrolle](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/project/user-access) für die Umgebung verfügen. Eine manuelle Sicherung kann innerhalb von sieben Tagen wiederhergestellt werden.
 
-Erstellen Sie für Pro Staging und Produktion einen Datenbank-Dump, wenn Sie ein separates manuelles Datenbank-Backup benötigen. Ihr Team ist für die Erstellung und Wiederherstellung von Datenbank-Dumps verantwortlich. Adobe/Platform führt diese vom Kunden verwalteten Dump-/Wiederherstellungsvorgänge nicht durch. Siehe [Datenbank sichern](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/database-dump).
+Erstellen Sie für Pro Staging und Produktion einen Datenbank-Dump, wenn Sie ein separates manuelles Datenbank-Backup benötigen. Ihr Team ist für die Erstellung und Wiederherstellung von Datenbank-Dumps verantwortlich. Adobe/Platform führt diese vom Kunden verwalteten Dump-/Wiederherstellungsvorgänge nicht durch. Siehe [Datenbank sichern](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/storage/database-dump).
 
 Sie können Code auch direkt auf Pro Staging- und Produktions-Clustern sichern. Der folgende Befehl erstellt ein komprimiertes Archiv unter `var/support` aus den aufgelisteten Anwendungs- und Projektpfaden, wobei `pub/media` ausgeschlossen wird. Es wird kein Backup der Datenbank erstellt, sondern bei Bedarf ein separater Datenbank-Dump. Überprüfen Sie die enthaltenen Pfade und Ausschlüsse für Ihr Projekt, bevor Sie das Archiv verwenden. Führen Sie den Befehl im Terminal aus und passen Sie ihn für Ordner oder Pfade an, die Sie ein- oder ausschließen möchten:
 
@@ -198,7 +198,7 @@ mkdir -p var/support
 /usr/bin/nice -n 15 /bin/tar -czhf var/support/code-$(date +"%Y%m%d%H%M%p").tar.gz app bin composer.* dev lib pub/*.php pub/errors setup vendor --exclude='pub/media'
 ```
 
-Siehe [Sicherungsverwaltung](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/snapshots).
+Siehe [Sicherungsverwaltung](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/storage/snapshots).
 
 #### Wie kann ich die Wiederherstellung aus einer automatischen Sicherung anfordern?
 
@@ -210,7 +210,7 @@ Der Zeitaufwand für einen Datenbank-Dump hängt von der Datenbankgröße und de
 
 Für geeignete manuelle Snapshot-Wiederherstellungen gibt Experience League Beispiele von etwa einer Stunde für eine 60-GB-Datenbank bis zu fünf Stunden für eine Datenbank mit mehr als 200 GB. Dabei handelt es sich um Wiederherstellungsschätzungen, nicht um Garantien, und die manuelle Snapshot-Wiederherstellung ist für Pro Staging oder Produktion nicht verfügbar.
 
-Siehe [Datenbank sichern](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/database-dump).
+Siehe [Datenbank sichern](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/storage/database-dump).
 
 ### &#x200B;6. Kapazität, Speicher und automatische Skalierung
 
@@ -218,7 +218,7 @@ Siehe [Datenbank sichern](https://experienceleague.adobe.com/en/docs/commerce-on
 
 Wenn Sie eine Pro-Integrationsumgebung in Standardgröße verwenden, können Sie über den Adobe Commerce-Support ein Upgrade auf Enhanced Integration anfordern.
 
-Die erweiterte Integration bietet mehr Ressourcen, löst jedoch möglicherweise nicht alle Leistungsprobleme. Der Nutzen hängt von den Ressourcenanforderungen Ihres Programms ab. Informationen zu Leistungspraktiken für die Integrationsumgebung finden Sie unter [Anleitung zur Integrationsumgebung](https://experienceleague.adobe.com/en/docs/commerce-cloud-service/user-guide/architecture/starter-architecture?lang=en#integration-environment).
+Die erweiterte Integration bietet mehr Ressourcen, löst jedoch möglicherweise nicht alle Leistungsprobleme. Der Nutzen hängt von den Ressourcenanforderungen Ihres Programms ab. Informationen zu Leistungspraktiken für die Integrationsumgebung finden Sie unter [Anleitung zur Integrationsumgebung](https://experienceleague.adobe.com/de/docs/commerce-cloud-service/user-guide/architecture/starter-architecture?lang=en#integration-environment).
 
 Siehe Anfrage zur Verbesserung der [Integrationsumgebung](https://experienceleague.adobe.com/de/docs/experience-cloud-kcs/kbarticles/ka-27242).
 
@@ -253,7 +253,7 @@ Um die Aktivierung anzufordern, reichen Sie ein Support-Ticket mit dem Kontaktgr
 
 Sobald die automatische Skalierung aktiviert ist, wird der ausgehende Traffic von den IPs der Service-Knoten geleitet. Aktualisieren Sie die Drittanbieterseiten entsprechend. Fordern Sie weiterhin Kapazitäten an, bevor Sie geplante Veranstaltungen mit hohem Traffic planen.
 
-Siehe [Skalierte Architektur](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/architecture/scaled-architecture) und [Automatische Skalierung](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/architecture/autoscaling).
+Siehe [Skalierte Architektur](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/architecture/scaled-architecture) und [Automatische Skalierung](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/architecture/autoscaling).
 
 #### Wie lange dauert die Aktivierung der horizontalen automatischen Skalierung und welche Trigger dauert die Skalierung?
 
@@ -282,7 +282,7 @@ Der Anfrageprozess hängt von der Umgebung ab:
 
 Aufeinander folgende Datenträgererhöhungen können einer Abklingzeit von AWS unterliegen. Bestätigen Sie den Zeitpunkt mit dem Adobe-Support, bevor Sie eine weitere Erhöhung anfordern.
 
-Siehe [Speicherplatz verwalten](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/manage-disk-space).
+Siehe [Speicherplatz verwalten](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/storage/manage-disk-space).
 
 ### &#x200B;7. Domains und Zertifikate
 
@@ -297,7 +297,7 @@ Nachdem Adobe die Domain hinzugefügt hat, konfigurieren Sie DNS mit dem für je
 
 Wenn Sie sowohl die Apex-Domain als auch eine Subdomain konfigurieren, konfigurieren Sie für jede Domain den entsprechenden Eintrag. Wenn Ihre DNS-Zone über eine restriktive CAA-Richtlinie verfügt, muss sie es Let&#39;s Encrypt erlauben, das Zertifikat auszustellen.
 
-Siehe [Checkliste starten](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/launch/checklist).
+Siehe [Checkliste starten](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/launch/checklist).
 
 #### Wie lange dauert die Bereitstellung von SSL-Zertifikaten?
 
@@ -307,7 +307,7 @@ Für eine Produktions-Domain, die noch nicht live ist, fordern Sie CNAME-Einträ
 
 Wenn die Zertifikatsüberprüfung fehlschlägt, überprüfen Sie, ob die DNS-Einträge mit den von Adobe bereitgestellten Werten übereinstimmen. Wenn Ihre DNS-Zone über eine restriktive CAA-Richtlinie verfügt, stellen Sie sicher, dass sie „Let&#39;s Encrypt“ zulässt.
 
-Siehe Häufig gestellte Fragen zu [SSL-Zertifikaten (TLS)](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/how-to/ssl-tls-certificates-for-magento-commerce-cloud-faq).
+Siehe Häufig gestellte Fragen zu [SSL-Zertifikaten (TLS)](https://experienceleague.adobe.com/de/docs/commerce-knowledge-base/kb/how-to/ssl-tls-certificates-for-magento-commerce-cloud-faq).
 
 #### Kann ich mein eigenes SSL-Zertifikat verwenden?
 
@@ -321,7 +321,7 @@ Hängen Sie keine Zertifikatsdateien an das Ticket an. Dateien, die an ein Ticke
 - **Verlängerung:** Mehr als 30 Tage vor Ablauf verlängern. Andernfalls ersetzt die Automatisierung von Adobe das benutzerdefinierte Zertifikat durch ein „Let&#39;s Encrypt“-Zertifikat.
 - **Platzhalterzertifikate:** werden nur als benutzerdefinierte Zertifikate unterstützt.
 
-Siehe [Informationen zur Gültigkeit benutzerdefinierter SSL-Zertifikate](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/custom-ssl-certificate-expiration-information).
+Siehe [Informationen zur Gültigkeit benutzerdefinierter SSL-Zertifikate](https://experienceleague.adobe.com/de/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/custom-ssl-certificate-expiration-information).
 
 ### &#x200B;8. Zugriff und Konnektivität
 
@@ -331,7 +331,7 @@ Ja, für Pro Staging und Produktion. Senden Sie ein Support-Ticket für die Umge
 
 #### Wo finde ich meine ausgehenden IP-Adressen für eine Drittanbieter-Zulassungsliste?
 
-Das hängt von der Umgebung ab. Verwenden Sie für die Integration die veröffentlichten regionalen IP-Adressen für [regionale IP-Adressen](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/regional-ip-addresses). Für Pro-Staging und Produktion kann ausgehender Traffic je nach Projektarchitektur Knotenadressen oder NAT-basierte Ausgänge über Kern- oder Service-Knoten verwenden. Bitten Sie den Adobe-Support, die für Ihre Umgebung geltenden ausgehenden IP-Adressen zu bestätigen, bevor Sie die Zulassungslisten von Drittanbietern aktualisieren. Wenn die automatische Skalierung aktiviert ist, überprüfen Sie, ob auch Service-Knoten-IPs erforderlich sind. Wenn Sie Hilfe benötigen, öffnen Sie einen Support-Fall.
+Das hängt von der Umgebung ab. Verwenden Sie für die Integration die veröffentlichten regionalen IP-Adressen für [regionale IP-Adressen](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/project/regional-ip-addresses). Für Pro-Staging und Produktion kann ausgehender Traffic je nach Projektarchitektur Knotenadressen oder NAT-basierte Ausgänge über Kern- oder Service-Knoten verwenden. Bitten Sie den Adobe-Support, die für Ihre Umgebung geltenden ausgehenden IP-Adressen zu bestätigen, bevor Sie die Zulassungslisten von Drittanbietern aktualisieren. Wenn die automatische Skalierung aktiviert ist, überprüfen Sie, ob auch Service-Knoten-IPs erforderlich sind. Wenn Sie Hilfe benötigen, öffnen Sie einen Support-Fall.
 
 #### Warum erhalte ich 403-Fehler in der Admin-Liste?
 
@@ -339,7 +339,7 @@ Eine „403 Forbidden“-Antwort bedeutet, dass die Anfrage verstanden wurde, de
 
 #### Wie richte ich AWS PrivateLink ein?
 
-Senden Sie ein Support-Ticket mit Ihrer Projekt-ID, AWS-Konto-ID, dem Endpunkt-Service-Namen und den benötigten Ports (z. B. 3306 für MySQL). Adobe und Ihr Team schließen jeweils eine Seite der Verbindung ab, dann akzeptieren Sie die ausstehende Verbindung. Die Einrichtung dauert in der Regel einige Werktage. Informationen zu Voraussetzungen und Setup-Details finden Sie unter [PrivateLink-Service](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/privatelink-service).
+Senden Sie ein Support-Ticket mit Ihrer Projekt-ID, AWS-Konto-ID, dem Endpunkt-Service-Namen und den benötigten Ports (z. B. 3306 für MySQL). Adobe und Ihr Team schließen jeweils eine Seite der Verbindung ab, dann akzeptieren Sie die ausstehende Verbindung. Die Einrichtung dauert in der Regel einige Werktage. Informationen zu Voraussetzungen und Setup-Details finden Sie unter [PrivateLink-Service](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/privatelink-service).
 
 #### Wie erhalte ich Zugriff auf New Relic?
 
@@ -351,7 +351,7 @@ Bitten Sie den Kontoinhaber, Sie unter **Administration** > **Benutzerverwaltung
 - **Nerdlet nicht gefunden:** Die App ist möglicherweise nicht aktiviert oder Ihr Benutzer hat nur Basiszugriff.
 - **Projekt nicht konfiguriert oder Kontoinhaber kann nicht darauf zugreifen:** Wenden Sie sich an Ihren Adobe-Kundenbetreuer (CTA) oder senden Sie ein Support-Ticket zur Konfigurationsunterstützung.
 
-Siehe [Kein Zugriff auf New Relic im Adobe Commerce Cloud-Projekt](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/cannot-access-new-relic-for-adobe-commerce-cloud-account).
+Siehe [Kein Zugriff auf New Relic im Adobe Commerce Cloud-Projekt](https://experienceleague.adobe.com/de/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/cannot-access-new-relic-for-adobe-commerce-cloud-account).
 
 #### Kann ich sudo- oder root-Zugriff oder die Server-Passwörter erhalten?
 
@@ -361,13 +361,13 @@ Nein. Cloud-Umgebungen sind verwaltete Infrastrukturen. Der Zugriff ist auf die 
 
 Nein. Der SSH-Zugriff erfordert einen Projektbenutzer mit einer Rolle in der Umgebung. Wenn ein Anbieter nur Dateien übertragen muss, verwenden Sie sFTP.
 
-Siehe [Sichere Verbindungen](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/secure-connections).
+Siehe [Sichere Verbindungen](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/develop/secure-connections).
 
 #### Warum kann ich keine Verbindung über SSH herstellen?
 
 Vergewissern Sie sich, dass der/die Benutzende dem Projekt mit der Rolle in dieser Umgebung hinzugefügt wird und dass die Multi-Faktor-Authentifizierung eingerichtet ist. Wenn Sie gerade den SSH-Schlüssel oder -Benutzer hinzugefügt haben, stellen Sie die Umgebung erneut bereit.
 
-Siehe [SSH-Zugriff verweigert, nachdem Benutzer oder SSH-Schlüssel hinzugefügt wurde](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-34043).
+Siehe [SSH-Zugriff verweigert, nachdem Benutzer oder SSH-Schlüssel hinzugefügt wurde](https://experienceleague.adobe.com/de/docs/experience-cloud-kcs/kbarticles/ka-34043).
 
 ### &#x200B;9. E-Mail (SendGrid)
 
@@ -377,7 +377,7 @@ Senden Sie ein Support-Ticket mit der sendenden Domain und der „Von“-Adresse
 
 #### E-Mails kommen nicht an. Was soll ich überprüfen?
 
-Für die Integration und das Starter-Staging verwenden Sie die Einstellung **Ausgehende E-Mails aktivieren** der Cloud-Konsole: Öffnen Sie Ihr Projekt, wechseln Sie zu **Umgebungen**, wählen Sie die Umgebung aus, öffnen Sie **Umgebung konfigurieren** und aktivieren Sie den Umschalter. Diese Einstellung steuert nicht die Pro-Staging- oder Produktionsumgebung, in der ausgehende E-Mails standardmäßig aktiviert sind. Die Cloud-Konsole spiegelt möglicherweise nicht den tatsächlichen Status wider. Wenn der Pro-Status bestätigt werden muss, wenden Sie sich an den Adobe Commerce-Support. Siehe [Ausgehende E-Mails konfigurieren](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/outgoing-emails). Vergewissern Sie sich, dass die Absenderadresse eine Domain verwendet, deren Inhaber Sie sind, und dass die DNS-Einträge der Absenderdomäne korrekt konfiguriert sind. Überprüfen Sie für Pro Staging und Produktion, ob alle vom Support bereitgestellten SendGrid-Authentifizierungseinträge im DNS veröffentlicht werden.
+Für die Integration und das Starter-Staging verwenden Sie die Einstellung **Ausgehende E-Mails aktivieren** der Cloud-Konsole: Öffnen Sie Ihr Projekt, wechseln Sie zu **Umgebungen**, wählen Sie die Umgebung aus, öffnen Sie **Umgebung konfigurieren** und aktivieren Sie den Umschalter. Diese Einstellung steuert nicht die Pro-Staging- oder Produktionsumgebung, in der ausgehende E-Mails standardmäßig aktiviert sind. Die Cloud-Konsole spiegelt möglicherweise nicht den tatsächlichen Status wider. Wenn der Pro-Status bestätigt werden muss, wenden Sie sich an den Adobe Commerce-Support. Siehe [Ausgehende E-Mails konfigurieren](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/project/outgoing-emails). Vergewissern Sie sich, dass die Absenderadresse eine Domain verwendet, deren Inhaber Sie sind, und dass die DNS-Einträge der Absenderdomäne korrekt konfiguriert sind. Überprüfen Sie für Pro Staging und Produktion, ob alle vom Support bereitgestellten SendGrid-Authentifizierungseinträge im DNS veröffentlicht werden.
 
 Senden Sie in der -Umgebung eine kontrollierte Testnachricht an eine Adresse, die Sie überprüfen können, und überprüfen Sie dann den Posteingang und den Spam-Ordner:
 
@@ -389,7 +389,7 @@ Untersuchen Sie in Pro-Umgebungen `/var/log/mail.log` auf Versandfehler, einschl
 
 Wenn das Problem weiterhin besteht, reichen Sie ein Support-Ticket mit der Umgebung, der betroffenen Empfängeradresse, dem Betreff der Nachricht und der ungefähren Versandzeit ein. Der Support kann die SendGrid-Aktivitätsprotokolle für die letzten 30 Tage überprüfen.
 
-Siehe [SendGrid-E-Mail-Dienst](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/sendgrid) und [Ausgehende E-Mails konfigurieren](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/outgoing-emails).
+Siehe [SendGrid-E-Mail-Dienst](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/project/sendgrid) und [Ausgehende E-Mails konfigurieren](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/project/outgoing-emails).
 
 #### Kann ich E-Mail-Protokolle für die letzten 30 Tage erhalten?
 
@@ -407,7 +407,7 @@ Die Produktion hat keine feste monatliche Obergrenze, während die Reputation de
 
 **Nachrichtengröße:** Nachrichten sind auf insgesamt 30 MB beschränkt. Beilagen unter 10 MB aufbewahren.
 
-Siehe [E-Mails, die nicht gesendet werden, wenn die SendGrid-Guthaben überschritten wurden](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-25701), [Dateibeschränkung für SendGrid](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/sendgrid-file-limitation) und [E-Mails, die an Spam gesendet werden](https://experienceleague.adobe.com/de/docs/experience-cloud-kcs/kbarticles/ka-27596).
+Siehe [E-Mails, die nicht gesendet werden, wenn die SendGrid-Guthaben überschritten wurden](https://experienceleague.adobe.com/de/docs/experience-cloud-kcs/kbarticles/ka-25701), [Dateibeschränkung für SendGrid](https://experienceleague.adobe.com/de/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/sendgrid-file-limitation) und [E-Mails, die an Spam gesendet werden](https://experienceleague.adobe.com/de/docs/experience-cloud-kcs/kbarticles/ka-27596).
 
 ### &#x200B;10. Anmeldedaten und Bereitstellungen
 
@@ -439,7 +439,7 @@ Wenn Sie fertig sind, führen Sie Folgendes aus:
 vendor/bin/ece-tools cron:enable
 ```
 
-Siehe [Crons-Eigenschaft](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/app/properties/crons-property).
+Siehe [Crons-Eigenschaft](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/configure/app/properties/crons-property).
 
 ### &#x200B;11. Erhalten von Unterstützung
 
@@ -453,4 +453,4 @@ Der Support kann einen Fall nach weiteren Versuchen schließen, wenn Sie nicht i
 
 #### Wie erhalte ich eine Benachrichtigung über geplante Wartungsarbeiten?
 
-Abonnieren Sie proaktive Benachrichtigungen unter [status.adobe.com](https://status.adobe.com/help/proactivesubscriptions) und wählen Sie Adobe Commerce.
+Abonnieren Sie proaktive Benachrichtigungen unter [status.adobe.com](https://status.adobe.com/de-de/help/proactivesubscriptions) und wählen Sie Adobe Commerce.
