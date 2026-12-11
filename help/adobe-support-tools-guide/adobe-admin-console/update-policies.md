@@ -35,7 +35,7 @@ Erfahren Sie, wie ein globaler Administrator Richtlinien für eine Organisation 
 
 >[!NOTE]
 >
->Wählen Sie in der [Global Admin Console](https://helpx.adobe.com/enterprise/global-admin-console/adopt-global-administration.html) ein Unternehmen aus der Hierarchie aus und navigieren Sie zur Registerkarte **Richtlinien**, um die Richtlinien zuzulassen, zu verbieten oder zu sperren.
+>Wählen Sie in der [Global Admin Console](https://helpx.adobe.com/de/enterprise/global-admin-console/adopt-global-administration.html) ein Unternehmen aus der Hierarchie aus und navigieren Sie zur Registerkarte **Richtlinien**, um die Richtlinien zuzulassen, zu verbieten oder zu sperren.
 >
 > [Bei Global Admin Console anmelden](https://global-admin-console.adobe.com/)
 
@@ -46,14 +46,14 @@ Wenn die Richtlinie **Anspruchsdomänen** beispielsweise auf *Nicht zulässig* f
 
 Gehen Sie wie folgt vor, um die Richtlinien einer Organisation zu ändern:
 
-1. Wählen Sie in der Global Admin Console [eine zu bearbeitende Organisation aus](https://helpx.adobe.com/enterprise/global-admin-console/overview.html) und navigieren Sie dann zur Registerkarte **[!UICONTROL Richtlinien]**.
-1. Select ist der Umschalter für die entsprechende Richtlinie, um dies zuzulassen oder zu verbieten. Sie können auch eine Richtlinie sperren, sodass sie nur von einem globalen Administrator der [ausgewählten Organisation](https://helpx.adobe.com/enterprise/global-admin-console/overview.html) oder der übergeordneten Organisation geändert oder entsperrt werden kann.
+1. Wählen Sie in der Global Admin Console [eine zu bearbeitende Organisation aus](https://helpx.adobe.com/de/enterprise/global-admin-console/overview.html) und navigieren Sie dann zur Registerkarte **[!UICONTROL Richtlinien]**.
+1. Select ist der Umschalter für die entsprechende Richtlinie, um dies zuzulassen oder zu verbieten. Sie können auch eine Richtlinie sperren, sodass sie nur von einem globalen Administrator der [ausgewählten Organisation](https://helpx.adobe.com/de/enterprise/global-admin-console/overview.html) oder der übergeordneten Organisation geändert oder entsperrt werden kann.
 1. Um eine Richtlinie zu sperren, wählen Sie das Symbol **[!UICONTROL Sperren]** ![Sperren](./assets/lock.png) aus. Wenn Sie den Mauszeiger über die Sperre bewegen, wird der Name der ausgewählten Organisation angezeigt. Weitere Informationen zu [Richtliniensperren](#policy-locks).
-1. Select **[!UICONTROL Ausstehende Änderungen überprüfen]**, nachdem Sie die Bearbeitung der Organisationen abgeschlossen haben. Wählen Sie nach der Überprüfung **[!UICONTROL Änderungen übermitteln]**, um [diese auszuführen](https://helpx.adobe.com/enterprise/global-admin-console/execute-jobs.html).
+1. Select **[!UICONTROL Ausstehende Änderungen überprüfen]**, nachdem Sie die Bearbeitung der Organisationen abgeschlossen haben. Wählen Sie nach der Überprüfung **[!UICONTROL Änderungen übermitteln]**, um [diese auszuführen](https://helpx.adobe.com/de/enterprise/global-admin-console/execute-jobs.html).
 
 ## Richtliniensperren {#policy-locks}
 
-Wenn eine Richtlinie gesperrt ist, kann ihr Wert erst geändert werden, nachdem die Richtlinie entsperrt wurde. Die Global Admin Console merkt sich die [ausgewählte Organisation](https://helpx.adobe.com/enterprise/global-admin-console/overview.html) in der Organisationsauswahl als die Organisation, für die die Richtlinie gesperrt wurde. Jeder globale Administrator dieser ausgewählten Organisation oder einer Organisation weiter oben in der Struktur hat die Berechtigung, die Richtlinie zu entsperren. Globale Administratoren, deren Umfang kleiner ist als diese Organisation, haben nicht die Berechtigung, Richtlinienwerte zu entsperren und zu ändern.
+Wenn eine Richtlinie gesperrt ist, kann ihr Wert erst geändert werden, nachdem die Richtlinie entsperrt wurde. Die Global Admin Console merkt sich die [ausgewählte Organisation](https://helpx.adobe.com/de/enterprise/global-admin-console/overview.html) in der Organisationsauswahl als die Organisation, für die die Richtlinie gesperrt wurde. Jeder globale Administrator dieser ausgewählten Organisation oder einer Organisation weiter oben in der Struktur hat die Berechtigung, die Richtlinie zu entsperren. Globale Administratoren, deren Umfang kleiner ist als diese Organisation, haben nicht die Berechtigung, Richtlinienwerte zu entsperren und zu ändern.
 
 Um eine gesperrte Umgebung zu erstellen, legen Sie die gewünschten Richtlinienwerte für Ihre untergeordneten Organisationen fest und sperren Sie sie dann. Globale Administratoren dieser untergeordneten Organisationen können die Richtlinienwerte nicht bearbeiten.
 
